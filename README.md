@@ -12,9 +12,25 @@
 
 ---
 
-I build systems that turn messy market and payments data into something you can trust. Before Columbia I spent two years as a data analyst / engineer at **O!Dengi**, a fintech in Kyrgyzstan: I migrated core payments reporting from Oracle to PostgreSQL, built 35+ Airflow pipelines and automated reporting that saved the team 20+ hours a week. I also studied corporate finance, worked in accounting, and taught programming to 200+ students.
+I build systems that turn messy market and payments data into something you can trust. I have almost two years of data analyst / engineering experience across fintech and startups, a background in corporate finance and accounting, and three years of teaching programming.
 
 Now I apply the same habits to markets: fast code, careful data, and honest out-of-sample testing.
+
+### 💼 Experience
+
+**Data Analyst · Green Telecom Service (O!Dengi, fintech)** · Bishkek · Jun 2025 – Mar 2026
+- Migrated 35+ Airflow pipelines for core payments reporting from Oracle to PostgreSQL (~5M rows a week) after a bank acquisition; cut end-of-day settlement query time by 20%
+- Automated KPI and financial reporting with ~40 Telegram bots on Airflow, saving the team 20+ hours a week
+- Built 30+ Grafana, Metabase and Superset dashboards for Product and Anti-Fraud, plus a logged, access-controlled client-lookup tool for Anti-Fraud
+
+**Data Analyst (part-time) · Delta Engineering (startup)** · Aug 2024 – May 2025
+- Designed the database for a staffing startup and built investor analytics (active users, order value) in SQL
+
+**Python Instructor (part-time) · Codify Academy** · Oct 2022 – Jun 2025
+- Taught Python, HTML/CSS and Scratch to 200+ students aged 6–18; organised programming tournaments for 100+ participants
+
+**Accounting Assistant (part-time) · Trade Export CA** · May 2024 – Dec 2024
+- Processed primary accounting documents and verified journal entries
 
 ### 🔬 Featured projects
 
@@ -46,6 +62,11 @@ Now I apply the same habits to markets: fast code, careful data, and honest out-
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+
+### 🎓 Education
+
+**Columbia University** — B.S. Mathematics & Statistics, expected Dec 2028<br/>
+**Bishkek Financial and Economic College** — Associate degree in Corporate Finance, cum laude (2021 – 2024)
 
 ### 📚 At Columbia
 
